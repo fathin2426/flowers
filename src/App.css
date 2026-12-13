@@ -559,3 +559,36 @@ body {
     gap: 18px;
   }
 }
+/* FINAL PAGE POLISH */
+
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #ff9cbd;
+  border-color: #ff9cbd;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #ff9cbd;
+  outline-offset: 4px;
+}
+
+::selection {
+  background-color: #ffb6ce;
+  color: #3d2933;
+}
