@@ -1,12 +1,145 @@
-import './App.css';
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
-function App() {
-  return (
-    <div>
-      <h1>Bloom & Blossom</h1>
-      <p>Bringing beauty and happiness through flowers.</p>
-    </div>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffaf9;
+  color: #333;
+}
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+}
+
+.logo {
+  color: #d94f83;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #d94f83;
+}
+
+.nav-button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background-color: #d94f83;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  padding: 60px 10%;
+  background: linear-gradient(
+    120deg,
+    #fff0f4,
+    #ffe1eb,
+    #f9e8df
   );
 }
 
-export default App;
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-subtitle {
+  color: #d94f83;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 55px;
+  line-height: 1.3;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #d94f83;
+}
+
+.hero-content > p:not(.hero-subtitle) {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.hero-button {
+  padding: 15px 32px;
+  background-color: #d94f83;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-button:hover,
+.nav-button:hover {
+  background-color: #b93669;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    min-height: 70vh;
+    padding: 50px 7%;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+}
