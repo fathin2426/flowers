@@ -1,3 +1,4 @@
+
 import './App.css';
 
 function Navbar() {
@@ -22,19 +23,16 @@ function Hero() {
     <section className="hero" id="home">
       <div className="hero-content">
         <p className="hero-subtitle">WELCOME TO BLOOM & BLOSSOM</p>
-
         <h1>
           Flowers Make
           <br />
           Life More <span>Beautiful</span>
         </h1>
-
         <p>
           Discover the beauty of fresh flowers.
           Make every moment special with our
           beautiful floral collections.
         </p>
-
         <button className="hero-button">Explore Flowers</button>
       </div>
     </section>
@@ -72,7 +70,6 @@ function FeaturedFlowers() {
         {flowers.map((flower, index) => (
           <div className="flower-card" key={index}>
             <img src={flower.image} alt={flower.name} />
-
             <div className="flower-info">
               <h3>{flower.name}</h3>
               <p>{flower.price}</p>
@@ -97,13 +94,11 @@ function About() {
 
       <div className="about-content">
         <p className="about-subtitle">ABOUT OUR SHOP</p>
-
         <h2>
           Bringing Nature's
           <br />
           Beauty to <span>Your Life</span>
         </h2>
-
         <p>
           At Bloom & Blossom, we believe that flowers
           have the power to make every moment special.
@@ -111,12 +106,10 @@ function About() {
           birthdays, celebrations, weddings and
           everyday happiness.
         </p>
-
         <p>
           Our mission is to spread love, joy and
           happiness through the beauty of flowers.
         </p>
-
         <button className="about-button">Discover More</button>
       </div>
     </section>
@@ -168,6 +161,36 @@ function WhyChooseUs() {
   );
 }
 
+function Contact() {
+  return (
+    <section className="contact" id="contact">
+      <div className="contact-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Let's Talk Flowers!</h2>
+        <span>We would love to hear from you.</span>
+      </div>
+
+      <div className="contact-container">
+        <div className="contact-info">
+          <h3>Contact Information</h3>
+          <p>🌸 Bloom & Blossom</p>
+          <p>📍 Karaikudi, Tamil Nadu</p>
+          <p>📞 +91 98765 43210</p>
+          <p>✉️ hello@bloomandblossom.com</p>
+        </div>
+
+        <form className="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <input type="text" placeholder="Subject" required />
+          <textarea placeholder="Your Message" rows="5" required />
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  );
+}
+
 function App() {
   return (
     <>
@@ -176,6 +199,7 @@ function App() {
       <FeaturedFlowers />
       <About />
       <WhyChooseUs />
+      <Contact />
     </>
   );
 }
