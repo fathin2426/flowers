@@ -1,18 +1,15 @@
-
 import './App.css';
 
 function Navbar() {
   return (
     <nav className="navbar">
       <h2 className="logo">Bloom & Blossom 🌸</h2>
-
       <div className="nav-links">
         <a href="#home">Home</a>
         <a href="#flowers">Flowers</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
-
       <button className="nav-button">Shop Now</button>
     </nav>
   );
@@ -191,6 +188,38 @@ function Contact() {
   );
 }
 
+function Footer() {
+  return (
+    <footer className="footer">
+      <div className="footer-content">
+        <h2>Bloom & Blossom 🌸</h2>
+
+        <p>
+          Spreading happiness through beautiful flowers.
+          Make every moment bloom!
+        </p>
+
+        <div className="footer-links">
+          <a href="#home">Home</a>
+          <a href="#flowers">Flowers</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div className="footer-social">
+          <a href="https://www.instagram.com/">Instagram</a>
+          <a href="https://www.facebook.com/">Facebook</a>
+          <a href="https://www.pinterest.com/">Pinterest</a>
+        </div>
+
+        <div className="footer-bottom">
+          <p>© 2026 Bloom & Blossom. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
 function App() {
   return (
     <>
@@ -200,6 +229,7 @@ function App() {
       <About />
       <WhyChooseUs />
       <Contact />
+      <Footer />
     </>
   );
 }
