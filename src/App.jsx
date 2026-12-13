@@ -85,12 +85,51 @@ function FeaturedFlowers() {
   );
 }
 
+function About() {
+  return (
+    <section className="about" id="about">
+      <div className="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=700"
+          alt="Beautiful flower arrangement"
+        />
+      </div>
+
+      <div className="about-content">
+        <p className="about-subtitle">ABOUT OUR SHOP</p>
+
+        <h2>
+          Bringing Nature's
+          <br />
+          Beauty to <span>Your Life</span>
+        </h2>
+
+        <p>
+          At Bloom & Blossom, we believe that flowers
+          have the power to make every moment special.
+          We offer beautiful and fresh flowers for
+          birthdays, celebrations, weddings and
+          everyday happiness.
+        </p>
+
+        <p>
+          Our mission is to spread love, joy and
+          happiness through the beauty of flowers.
+        </p>
+
+        <button className="about-button">Discover More</button>
+      </div>
+    </section>
+  );
+}
+
 function App() {
   return (
     <>
       <Navbar />
       <Hero />
       <FeaturedFlowers />
+      <About />
     </>
   );
 }
