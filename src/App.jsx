@@ -123,6 +123,51 @@ function About() {
   );
 }
 
+function WhyChooseUs() {
+  const features = [
+    {
+      icon: '🌷',
+      title: 'Fresh Flowers',
+      description: 'We provide fresh and beautiful flowers every day.'
+    },
+    {
+      icon: '🚚',
+      title: 'Fast Delivery',
+      description: 'Get your favourite flowers delivered to your doorstep.'
+    },
+    {
+      icon: '💝',
+      title: 'Beautiful Gifts',
+      description: 'Make every occasion special with our lovely bouquets.'
+    },
+    {
+      icon: '🌿',
+      title: 'Best Quality',
+      description: 'We carefully select the finest flowers for you.'
+    }
+  ];
+
+  return (
+    <section className="why-choose" id="why-us">
+      <div className="section-heading">
+        <p>WHY BLOOM & BLOSSOM</p>
+        <h2>Why Choose Us?</h2>
+        <span>We make every flower experience special.</span>
+      </div>
+
+      <div className="features-container">
+        {features.map((feature, index) => (
+          <div className="feature-card" key={index}>
+            <div className="feature-icon">{feature.icon}</div>
+            <h3>{feature.title}</h3>
+            <p>{feature.description}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function App() {
   return (
     <>
@@ -130,6 +175,7 @@ function App() {
       <Hero />
       <FeaturedFlowers />
       <About />
+      <WhyChooseUs />
     </>
   );
 }
